@@ -29,7 +29,9 @@
   h2.degree { margin-top:34px; }
   ul.courses { list-style:none; padding:0; margin:0; }
   ul.courses li { display:flex; gap:14px; padding:4px 0; border-bottom:1px dashed var(--line); }
-  ul.courses .code { flex:0 0 120px; color:var(--muted); font-variant-numeric:tabular-nums; }
+  ul.courses .code { flex:0 0 90px; color:var(--muted); font-variant-numeric:tabular-nums; }
+  ul.courses .name { flex:1; }
+  ul.courses .deg { color:var(--muted); font-size:14px; border:1px solid var(--line); border-radius:10px; padding:0 8px; align-self:center; }
   @media (max-width:520px) { ul.courses .code { flex-basis:90px; } }
 
 </style>
@@ -49,68 +51,28 @@
   <h1>Courses</h1>
   <p class="muted">Relevant courses from my MS and BS in Computer Science at LUMS.</p>
 
-  <h2 class="degree">MS in Computer Science (2023&ndash;2026)</h2>
-  <h3>Machine Learning &amp; AI</h3>
+  <h2>Machine Learning &amp; AI</h2>
   <ul class="courses">
-    <li><span class="code">CS 5302</span>Generative AI for Speech and Language Processing</li>
-    <li><span class="code">CS 5304</span>Big Data Services and MLOps</li>
+    <li><span class="code">CS 535</span><span class="name">Machine Learning</span><span class="deg">BS</span></li>
+    <li><span class="code">CS 5302</span><span class="name">Generative AI for Speech and Language Processing</span><span class="deg">MS</span></li>
+    <li><span class="code">CS 432</span><span class="name">Introduction to Data Mining</span><span class="deg">BS</span></li>
+    <li><span class="code">CS 5304</span><span class="name">Big Data Services and MLOps</span><span class="deg">MS</span></li>
   </ul>
 
-  <h3>Systems &amp; Security</h3>
+  <h2>Systems &amp; Security</h2>
   <ul class="courses">
-    <li><span class="code">CS 5714</span>Network Security</li>
-    <li><span class="code">CS 582</span>Distributed Systems</li>
-    <li><span class="code">CS 678</span>Topics in Internet Research</li>
-    <li><span class="code">CS 5603</span>Cloud Development</li>
+    <li><span class="code">CS 5714</span><span class="name">Network Security</span><span class="deg">MS</span></li>
+    <li><span class="code">CS 382</span><span class="name">Network-Centric Computing</span><span class="deg">BS</span></li>
+    <li><span class="code">CS 678</span><span class="name">Topics in Internet Research</span><span class="deg">MS</span></li>
+    <li><span class="code">CS 582</span><span class="name">Distributed Systems</span><span class="deg">MS</span></li>
   </ul>
 
-  <h3>Theory</h3>
+  <h2>Software &amp; Theory</h2>
   <ul class="courses">
-    <li><span class="code">CS 510</span>Design and Analysis of Algorithms</li>
-    <li><span class="code">CS 501</span>Applied Probability</li>
+    <li><span class="code">CS 5603</span><span class="name">Cloud Development</span><span class="deg">MS</span></li>
+    <li><span class="code">CS 360</span><span class="name">Software Engineering</span><span class="deg">BS</span></li>
+    <li><span class="code">CS 510</span><span class="name">Design and Analysis of Algorithms</span><span class="deg">MS</span></li>
   </ul>
-
-  <h2 class="degree">BS in Computer Science (2018&ndash;2022)</h2>
-  <h3>Machine Learning &amp; AI</h3>
-  <ul class="courses">
-    <li><span class="code">CS 535</span>Machine Learning</li>
-    <li><span class="code">CS 432</span>Introduction to Data Mining</li>
-    <li><span class="code">CS 436</span>Computer Vision Fundamentals</li>
-    <li><span class="code">CS 331</span>Introduction to Artificial Intelligence</li>
-    <li><span class="code">CS 334</span>Principles and Techniques of Data Science</li>
-  </ul>
-
-  <h3>Systems &amp; Security</h3>
-  <ul class="courses">
-    <li><span class="code">CS 473</span>Network Security</li>
-    <li><span class="code">CS 382</span>Network-Centric Computing</li>
-    <li><span class="code">CS 370</span>Operating Systems</li>
-    <li><span class="code">CS 340</span>Databases</li>
-    <li><span class="code">CS 225</span>Fundamentals of Computer Systems</li>
-  </ul>
-
-  <h3>Programming &amp; Software</h3>
-  <ul class="courses">
-    <li><span class="code">CS 100</span>Computational Problem Solving</li>
-    <li><span class="code">CS 200</span>Introduction to Programming</li>
-    <li><span class="code">EE 202</span>Data Structures</li>
-    <li><span class="code">CS 300</span>Advanced Programming</li>
-    <li><span class="code">CS 360</span>Software Engineering</li>
-    <li><span class="code">CS 491</span>Senior Project</li>
-  </ul>
-
-  <h3>Theory &amp; Mathematics</h3>
-  <ul class="courses">
-    <li><span class="code">CS 310</span>Algorithms</li>
-    <li><span class="code">MATH 252</span>Discrete Mathematics</li>
-    <li><span class="code">MATH 204</span>Introduction to Formal Mathematics</li>
-    <li><span class="code">MATH 120</span>Linear Algebra with Differential Equations</li>
-    <li><span class="code">MATH 101 / 102</span>Calculus I and II</li>
-    <li><span class="code">MATH 210</span>Introduction to Differential Equations</li>
-    <li><span class="code">MATH 230</span>Probability</li>
-    <li><span class="code">MATH 231</span>Statistics</li>
-  </ul>
-
 </main>
 </body>
 </html>
