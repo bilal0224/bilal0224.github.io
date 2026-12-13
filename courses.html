@@ -25,6 +25,13 @@
   ul { margin:6px 0; padding-left:22px; }
   li { margin-bottom:3px; }
   .muted { color:var(--muted); }
+  h3 { font-size:17px; font-weight:600; margin:18px 0 6px; color:var(--accent); }
+  h2.degree { margin-top:34px; }
+  ul.courses { list-style:none; padding:0; margin:0; }
+  ul.courses li { display:flex; gap:14px; padding:4px 0; border-bottom:1px dashed var(--line); }
+  ul.courses .code { flex:0 0 120px; color:var(--muted); font-variant-numeric:tabular-nums; }
+  @media (max-width:520px) { ul.courses .code { flex-basis:90px; } }
+
 </style>
 </head>
 <body>
@@ -40,30 +47,70 @@
 </header>
 <main>
   <h1>Courses</h1>
-  <p class="muted">Courses I have taken at LUMS (BS and MS in Computer Science).</p>
+  <p class="muted">Relevant courses from my MS and BS in Computer Science at LUMS.</p>
 
-  <h2>Machine Learning &amp; AI</h2>
-  <ul>
-    <li>Machine Learning</li>
-    <li>Generative AI</li>
-    <li>Data Mining</li>
-    <li>MLOps</li>
+  <h2 class="degree">MS in Computer Science (2023&ndash;2026)</h2>
+  <h3>Machine Learning &amp; AI</h3>
+  <ul class="courses">
+    <li><span class="code">CS 5302</span>Generative AI for Speech and Language Processing</li>
+    <li><span class="code">CS 5304</span>Big Data Services and MLOps</li>
   </ul>
 
-  <h2>Systems &amp; Security</h2>
-  <ul>
-    <li>Network Security</li>
-    <li>Computer Networks</li>
-    <li>Topics on Internet Research</li>
-    <li>Distributed Systems</li>
+  <h3>Systems &amp; Security</h3>
+  <ul class="courses">
+    <li><span class="code">CS 5714</span>Network Security</li>
+    <li><span class="code">CS 582</span>Distributed Systems</li>
+    <li><span class="code">CS 678</span>Topics in Internet Research</li>
+    <li><span class="code">CS 5603</span>Cloud Development</li>
   </ul>
 
-  <h2>Software &amp; Theory</h2>
-  <ul>
-    <li>Cloud Development</li>
-    <li>Software Engineering</li>
-    <li>Algorithms</li>
+  <h3>Theory</h3>
+  <ul class="courses">
+    <li><span class="code">CS 510</span>Design and Analysis of Algorithms</li>
+    <li><span class="code">CS 501</span>Applied Probability</li>
   </ul>
+
+  <h2 class="degree">BS in Computer Science (2018&ndash;2022)</h2>
+  <h3>Machine Learning &amp; AI</h3>
+  <ul class="courses">
+    <li><span class="code">CS 535</span>Machine Learning</li>
+    <li><span class="code">CS 432</span>Introduction to Data Mining</li>
+    <li><span class="code">CS 436</span>Computer Vision Fundamentals</li>
+    <li><span class="code">CS 331</span>Introduction to Artificial Intelligence</li>
+    <li><span class="code">CS 334</span>Principles and Techniques of Data Science</li>
+  </ul>
+
+  <h3>Systems &amp; Security</h3>
+  <ul class="courses">
+    <li><span class="code">CS 473</span>Network Security</li>
+    <li><span class="code">CS 382</span>Network-Centric Computing</li>
+    <li><span class="code">CS 370</span>Operating Systems</li>
+    <li><span class="code">CS 340</span>Databases</li>
+    <li><span class="code">CS 225</span>Fundamentals of Computer Systems</li>
+  </ul>
+
+  <h3>Programming &amp; Software</h3>
+  <ul class="courses">
+    <li><span class="code">CS 100</span>Computational Problem Solving</li>
+    <li><span class="code">CS 200</span>Introduction to Programming</li>
+    <li><span class="code">EE 202</span>Data Structures</li>
+    <li><span class="code">CS 300</span>Advanced Programming</li>
+    <li><span class="code">CS 360</span>Software Engineering</li>
+    <li><span class="code">CS 491</span>Senior Project</li>
+  </ul>
+
+  <h3>Theory &amp; Mathematics</h3>
+  <ul class="courses">
+    <li><span class="code">CS 310</span>Algorithms</li>
+    <li><span class="code">MATH 252</span>Discrete Mathematics</li>
+    <li><span class="code">MATH 204</span>Introduction to Formal Mathematics</li>
+    <li><span class="code">MATH 120</span>Linear Algebra with Differential Equations</li>
+    <li><span class="code">MATH 101 / 102</span>Calculus I and II</li>
+    <li><span class="code">MATH 210</span>Introduction to Differential Equations</li>
+    <li><span class="code">MATH 230</span>Probability</li>
+    <li><span class="code">MATH 231</span>Statistics</li>
+  </ul>
+
 </main>
 </body>
 </html>
